@@ -1,6 +1,8 @@
 # 💫 About Me:
 🔭 I’m currently working on MERN Stack Projects and improving my DSA skills<br>👯 I’m looking to collaborate on Open Source and Web Development Projects<br>🤝 I’m looking for help with Advanced Backend Development<br>🌱 I’m currently learning Data Science and Machine Learning<br>💬 Ask me about HTML, CSS, JavaScript, React, Node.js<br>⚡ Fun fact: I love turning ideas into real-world web applications 🚀
 
+📫 Reach me at: shivaji40581149@gmail.com
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Saksenaji_40581) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/shiva-ji-196a7b375?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@shiva_ji42714) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivaji40581149@gmail.com) 
